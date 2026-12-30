@@ -1,0 +1,11 @@
+<header>
+  <a class="marca" href="#inicio">{{ nombre }}</a>
+
+  <!-- Navegación principal -->
+  <nav aria-label="Principal">
+    <!-- for para dibujar los enlaces -->
+    @for (enlace of enlaces; track enlace.destino) {
+      <a [href]="enlace.destino">{{ enlace.texto }}</a>
+    }
+  </nav>
+</header>

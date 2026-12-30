@@ -1,12 +1,13 @@
-import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { Component } from '@angular/core';
+import { Cabecera } from './cabecera/cabecera';
+
 
 @Component({
-  imports: [RouterOutlet],
-  selector: 'app-root',
+  imports: [Cabecera],// Componentes que se importan en este componente
+  selector: 'app-root', // Nombre de la etiqueta del componente que se usará en el HTML
+  templateUrl: './app.html', // Ruta del archivo HTML que contiene la plantilla del componente
   styleUrl: './app.css',
-  templateUrl: './app.html',
 })
 export class App {
-  protected readonly title = signal('web-elasaga');
+  protected readonly nombre = 'Emilio Lasaga';
 }

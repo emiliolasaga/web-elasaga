@@ -1,1 +1,22 @@
-/* You can add global styles to this file, and also import other style files */
+@import '@fontsource-variable/archivo/wdth.css';
+@import '@fontsource-variable/spline-sans-mono';
+
+:root {
+  --tinta: #14302b;
+  --papel: #ffffff;
+  --banda: #e1efdc;
+  --linea: #b9cdb4;
+  --oliva: #4a6a12;
+}
+
+body {
+  margin: 0;
+  font-family: 'Archivo Variable', sans-serif;
+  font-size: 18px;
+  line-height: 1.55;
+  color: var(--tinta);
+  background: var(--papel);
+}
+
+a { color: var(--tinta); }
+a:hover { color: var(--oliva); }
