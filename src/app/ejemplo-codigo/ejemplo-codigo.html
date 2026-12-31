@@ -1,0 +1,20 @@
+<div class="pestanas">
+  <button
+    type="button"
+    [class.activa]="lenguaje() === 'cobol'"
+    [attr.aria-pressed]="lenguaje() === 'cobol'"
+    (click)="elegir('cobol')"
+  >
+    COBOL
+  </button>
+
+  <button
+    type="button"
+    [class.activa]="lenguaje() === 'java'"
+    [attr.aria-pressed]="lenguaje() === 'java'"
+    (click)="elegir('java')">
+    Java
+  </button>
+</div>
+
+<pre>{{ codigo() }}</pre>

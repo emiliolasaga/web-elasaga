@@ -19,7 +19,7 @@ interface Enlace {
  * Clase que representa la cabecera de la página web.
  */
 export class Cabecera {
-  protected readonly nombre = 'Emilio Lasaga';
+  protected readonly logo = 'elasaga'; // Nombre del logo que se mostrará en la cabecera
 
   protected readonly enlaces: Enlace[] = [
     // Array de enlaces que se mostrarán en la cabecera

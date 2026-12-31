@@ -1,0 +1,36 @@
+:host {
+  flex: 1 1 380px;
+  min-width: 0;
+  background: var(--tinta);
+  color: var(--papel);
+}
+
+.pestanas {
+  display: flex;
+}
+
+button {
+  flex: 1;
+  min-height: 50px;
+  border: 0;
+  font: inherit;
+  font-weight: 600;
+  color: var(--tinta);
+  background: #c4d9bd;
+  cursor: pointer;
+}
+
+button.activa {
+  color: var(--papel);
+  background: var(--tinta);
+}
+
+pre {
+  min-height: 210px;
+  margin: 0;
+  padding: 24px;
+  overflow-x: auto;
+  font-family: 'Spline Sans Mono Variable', monospace;
+  font-size: 15px;
+  line-height: 1.75;
+}

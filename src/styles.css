@@ -20,3 +20,7 @@ body {
 
 a { color: var(--tinta); }
 a:hover { color: var(--oliva); }
+
+html {
+  scroll-padding-top: 90px;
+}

@@ -1,4 +1,19 @@
+:host {
+  display: block;
+  background-color: var(--papel);
+  border-bottom: 1px solid var(--linea);
+}
+
+@media (min-width: 800px) {
+  :host {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+  }
+}
+
 header {
+  width: calc(100% - 68px);
   max-width: 1120px;
   margin: 0 auto;
   padding: 14px 40px;
@@ -23,7 +38,15 @@ a {
 }
 
 .marca {
-  font-weight: 700;
+  padding: 4px 14px 4px 34px;
+  border: 2px solid var(--tinta);
+  font-size: 24px;
+  font-weight: 800;
+  font-stretch: 78%;
+  line-height: 32px;
+  background:
+    radial-gradient(circle, var(--papel) 3px, var(--tinta) 3.5px 5px, transparent 5.5px) 6px 0 / 16px 20px repeat-y,
+    linear-gradient(var(--banda) 50%, var(--papel) 50%);
 }
 
 nav a {
